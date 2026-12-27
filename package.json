@@ -1,0 +1,13 @@
+{
+  "name": "pivotpair-ic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python -m unittest -v",
+    "exercise": "node exercise.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.1"
+  }
+}

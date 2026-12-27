@@ -1,0 +1,35 @@
+[
+  [
+    0,
+    "curate",
+    [
+      "The trophy could not fit inside the suitcase because it was too _.",
+      "large",
+      "small",
+      "trophy",
+      "suitcase"
+    ]
+  ],
+  [
+    1,
+    "curate",
+    [
+      "The truck could not pass under the bridge because it was too _.",
+      "low",
+      "tall",
+      "truck",
+      "bridge"
+    ]
+  ],
+  [
+    1,
+    "curate",
+    [
+      "The key could not fit into the lock because it was too _.",
+      "wide",
+      "thick",
+      "key",
+      "lock"
+    ]
+  ]
+]
